@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+
+    font-family: Arial, sans-serif;
+    color: #1F2937;
+    background-color: #F2F4F7;
+}
+header {
+    width: 100%;
+    background-color: #340202;
+    padding: 10px 20px;
+    gap: 20px;
+    display: flex;
+    align-items: center;
+}
+
+header ul {
+    list-style: none; 
+    display: flex;
+    gap: 25px; 
+}
+header ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 10px;
+}
+
+a {
+    color: #670202;
+}
+
+a:hover {
+    color: #FCA311;
+}
