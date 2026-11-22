@@ -84,7 +84,63 @@ section div b {
 section div span {
 	font-size: 14px;
 	font-weight: bold;
-	color: #670202  ;
+	color: #670202;
 	margin-top: 4px;
     display:block
+}
+main {
+
+    margin-top: 30px;
+    margin-left: 60px;
+ 
+}
+
+main h1 {
+    font-weight: bold;
+    margin-left: 20px;
+    font-size: 35px;
+    color: #340202;
+    margin-bottom: 15px;
+}
+
+main img {
+    margin-top:35px;
+    border-radius: 12px;
+    width: 750px;  
+    height: 350px; 
+    display: block;
+    
+}
+main p{
+    margin-top: 15px;
+    margin-bottom:30px;
+    margin-right:80px;
+    display: flex;
+    text-indent: 30px;
+    color: #1a1818;
+    font-size: 25px;
+    font-weight: bold;
+
+}
+main p img {
+    width: 32px;
+    height: 32px;
+    display: inline;
+    margin-top: 0;
+}
+
+main p a {
+    text-decoration: none;
+}
+footer {
+    background-color: #340202;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+    margin-top: auto;
+    font-size: 15px;
+}
+
+footer b {
+    color: #FCA311;
 }
