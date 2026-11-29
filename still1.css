@@ -73,6 +73,16 @@ section div img {
 	border-radius: 8px;
 
 }
+section div img.fav-ikon {
+    width: 28px;
+    height: 28px;
+    display: block;
+    margin-left: auto;
+    margin-right: 6px;
+    margin-bottom: -34px;
+    cursor: pointer;
+    position: relative;
+}
 
 section div b {
 	font-size: 13px;
