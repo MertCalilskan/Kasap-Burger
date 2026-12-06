@@ -10,7 +10,6 @@ body {
     background-color: #F2F4F7;
 }
 header {
-    width: 100%;
     background-color: #340202;
     padding: 10px 20px;
     gap: 20px;
@@ -21,7 +20,7 @@ header {
 header ul {
     list-style: none; 
     display: flex;
-    gap: 25px; 
+    gap: 25px;    
 }
 header ul li a {
     text-decoration: none;
@@ -62,7 +61,6 @@ section div {
 	width: 160px;
 	padding: 8px;
 	text-align: center;
-	box-sizing: border-box;
 }
 
 
@@ -106,7 +104,6 @@ main {
 }
 
 main h1 {
-    font-weight: bold;
     margin-left: 20px;
     font-size: 35px;
     color: #340202;
@@ -126,7 +123,6 @@ main p{
     margin-bottom:30px;
     margin-right:80px;
     display: flex;
-    text-indent: 30px;
     color: #1a1818;
     font-size: 25px;
     font-weight: bold;
@@ -135,7 +131,6 @@ main p{
 main p img {
     width: 32px;
     height: 32px;
-    display: inline;
     margin-top: 0;
 }
 
@@ -147,7 +142,6 @@ footer {
     color: white;
     text-align: center;
     padding: 25px 20px;
-    margin-top: auto;
     font-size: 15px;
 }
 
