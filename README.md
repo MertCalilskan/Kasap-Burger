@@ -1,1 +1,3 @@
 [# Kasap-Burger](https://drive.google.com/drive/folders/1xDWDY3FlOakQgwE-J_quC2vRgtUIK8pm?usp=sharing)
+
+Projemin amacı Yenimahalle'nin güzide restoranlarından Kasap Burger için müşterilere restoranın iletişim, menü vb. bilgilere ulaşmasını saglicak bir web sitesi tasarlamaktır. Projede HTML ile sayfa yapısı, CSS ile tasarım, JavaScript ile de etkileşimli özellikler geliştirilmiştir.Sitede tüm sayfalarda ortak bir üst menü ve alt bilgi alanı kullanılarak tutarlı ve kolay gezilebilir. Ayrıca localStorage kullaılarak kullanıcının sayfada yaptığı değişiklikler sayfa yenilense de korunmaktadır.
